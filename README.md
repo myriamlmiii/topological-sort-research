@@ -1,22 +1,17 @@
-# Topological Sort  Project
+# Reading a citation graph in dependency order
 
-In this asisgnement we have implemented the topological sort
-research assignment originally provided by the user.  It models
-citation relationships between ten real academic papers on
-nanotechnology in sustainable agriculture and implements three
-topological sorting algorithms Kahn’s algorithm, a depth‑first search
-based sort, and a breadth‑first search (BFS) variant with level
-tracking.  In addition to the core functionality, this improved
-edition includes a clear reading schedule (from foundational to
-advanced papers), an inverted dependency analysis, comprehensive
-performance metrics, optional visualisations of the citation network
-and algorithm timings, and a concise README.
+**[Run the interactive demo ↗](https://myriamlmiii.github.io/myriamlmiii/#papers)** · [Experiment index](https://github.com/myriamlmiii/myriamlmiii/blob/main/PROJECTS.md)
+
+Can you read all ten papers without missing a prerequisite? Kahn’s algorithm peels off papers whose prerequisites are complete. Insert one hypothetical citation from the first paper to the last and watch the cycle stop the schedule.
+
+I modeled the dependencies between ten papers on sustainable agriculture. The Python implementation compares Kahn’s algorithm, depth-first search and a breadth-first variant that groups papers by reading level.
+
+[Reading schedule](results/reading_schedule.txt) · [Citation graph](results/citation_graph.png) · [Algorithm comparison](results/algorithm_comparison.csv) · [Tests](src/tests)
 
 ## Directory Structure
 
 ```
-improved_project/
-├── python/                  # (Unused stub for future Python scripts)
+topological-sort-research/
 ├── requirements.txt         # Python dependencies
 ├── results/
 │   ├── algorithm_comparison.csv    # CSV summarising algorithm metrics
